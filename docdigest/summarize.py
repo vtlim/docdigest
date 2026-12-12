@@ -12,7 +12,7 @@ import anthropic
 from .file_utils import parse_summaries_file
 
 # Claude model version - update when new versions are released
-CLAUDE_MODEL = "claude-sonnet-4-5-20250929"
+CLAUDE_MODEL = "claude-sonnet-5-5"
 
 # Claude Sonnet 4.5 pricing (per million tokens)
 CLAUDE_INPUT_PRICE = 3.00  # $3 per 1M input tokens
